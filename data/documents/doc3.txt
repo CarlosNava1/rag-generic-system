@@ -1,0 +1,2 @@
+Chunking is the process of splitting documents into smaller pieces before
+embedding them. This improves retrieval accuracy and context relevance.

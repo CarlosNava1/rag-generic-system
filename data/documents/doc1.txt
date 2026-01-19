@@ -1,0 +1,3 @@
+Retrieval-Augmented Generation (RAG) combines information retrieval with large
+language models to generate grounded and factual responses. It is commonly used
+to reduce hallucinations in language models.

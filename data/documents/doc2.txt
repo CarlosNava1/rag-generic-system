@@ -1,0 +1,3 @@
+Vector databases store embeddings that represent documents in high-dimensional
+space. Similarity search allows efficient retrieval of relevant documents based
+on semantic meaning.
